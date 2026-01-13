@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": ["./"],
+    "python.analysis.autoImportCompletions": true,
+    "python.pythonPath": "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3"
+}
